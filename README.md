@@ -13,7 +13,7 @@ Branch / Department: DS / First Year (Division F)
 
 Academic Year: 2026-2027
 
-GitHub:sohamchougule-byte/Pps-self-study-
+GitHub:[sohamchougule-byte/Pps-self-study](https://github.com/sohamchougule-byte/Pps-self-study-)-
 📁 Repository Structure
 assignment1_a.c - Syntax error fix (missing ; and &)
 assignment1_b.c - Logical error fix (= vs >=)
