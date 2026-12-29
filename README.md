@@ -3,9 +3,9 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 
 🧑‍🎓 Student Details:
 
-Student Name: 
+Student Name: Soham Sunil Chougule 
 
-Roll Number / PRN: 
+Roll Number / PRN: 53 
 
 Course Name: Programming Through Problem Solving (PPS)
 
@@ -13,7 +13,7 @@ Branch / Department: DS / First Year (Division F)
 
 Academic Year: 2026-2027
 
-GitHub: https://github.com/GaneshO77/PPS-self-study-
+GitHub:sohamchougule-byte/Pps-self-study-
 📁 Repository Structure
 assignment1_a.c - Syntax error fix (missing ; and &)
 assignment1_b.c - Logical error fix (= vs >=)
